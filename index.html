@@ -12,6 +12,7 @@ body {
     margin: 0;
     background: #f4f6f9;
     color: #263445;
+    line-height: 1.7;
 }
 
 header {
@@ -35,6 +36,10 @@ nav a {
     color: white;
     text-decoration: none;
     margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
 }
 
 main {
@@ -74,10 +79,57 @@ main {
     color: #17365d;
 }
 
+.content-section {
+    background: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    border: 1px solid #dce2e9;
+}
+
+.content-section h2 {
+    color: #17365d;
+}
+
+.content-section h3 {
+    color: #17365d;
+}
+
+.content-section a {
+    color: #174f83;
+    font-weight: bold;
+}
+
+.video-link {
+    display: inline-block;
+    background: #17365d;
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.video-link:hover {
+    background: #102840;
+}
+
 footer {
     text-align: center;
     padding: 25px;
     background: #e8edf3;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
 }
 </style>
 </head>
@@ -101,7 +153,9 @@ footer {
         <h2>Welcome to My Portfolio</h2>
         <p>
             This portfolio presents my work and development throughout
-            the Computer Science program.
+            the Computer Science program. It demonstrates my experience
+            with software engineering, algorithms and data structures,
+            database development, application testing, and security.
         </p>
     </section>
 
@@ -109,32 +163,195 @@ footer {
 
         <a class="tile" href="selfassessment.html">
             <h2>Professional Self-Assessment</h2>
-            <p>My Computer Science experience, skills, and professional goals.</p>
+            <p>
+                My Computer Science experience, technical skills,
+                professional development, and career goals.
+            </p>
         </a>
 
-        <a class="tile" href="codereview/">
+        <a class="tile" href="#code-review">
             <h2>Code Review</h2>
-            <p>Original application review and enhancement presentation.</p>
+            <p>
+                Review of the original Contact Management Application,
+                identified improvements, and planned enhancements.
+            </p>
         </a>
 
-        <a class="tile" href="originalproject/">
+        <a class="tile" href="#original-project">
             <h2>Original Project</h2>
-            <p>Original Contact Management Application.</p>
+            <p>
+                Original Java Contact Management Application and
+                its initial functionality before enhancements.
+            </p>
         </a>
 
         <a class="tile" href="softwaredesignandengineering/">
             <h2>Software Design and Engineering</h2>
-            <p>Module 3 enhancement.</p>
+            <p>
+                Module 3 enhancement involving application organization,
+                object-oriented programming, and input validation.
+            </p>
         </a>
 
         <a class="tile" href="algorithmsanddatastructure/">
             <h2>Algorithms and Data Structures</h2>
-            <p>Module 4 enhancement.</p>
+            <p>
+                Module 4 enhancement demonstrating HashMap,
+                TreeMap, contact organization, and data retrieval.
+            </p>
         </a>
 
         <a class="tile" href="database/">
             <h2>Database Enhancement</h2>
-            <p>Module 5 enhancement.</p>
+            <p>
+                Module 5 enhancement integrating SQLite, Java JDBC,
+                CRUD operations, and automated testing.
+            </p>
+        </a>
+
+    </section>
+
+
+    <section id="code-review" class="content-section">
+
+        <h2>Code Review</h2>
+
+        <p>
+            The code review for my CS 499 Computer Science Capstone
+            examines the original Contact Management Application
+            developed in Java. The purpose of this review was to
+            evaluate the existing application, understand how its
+            functionality was organized, and identify areas that
+            could be improved through software development enhancements.
+        </p>
+
+        <p>
+            The original application provided contact management
+            functionality using Java programming and object-oriented
+            design. During the review, I examined the existing source
+            code, application structure, contact management functionality,
+            and data storage methods. I identified opportunities to
+            improve the organization of the software, the efficiency
+            of managing contact records, and the way contact information
+            was stored and maintained.
+        </p>
+
+        <p>
+            One area identified for improvement was the application's
+            reliance on temporary in-memory storage. This meant that
+            contact information was not maintained through persistent
+            database storage. I also identified opportunities to improve
+            data organization, contact retrieval, input validation,
+            and application testing.
+        </p>
+
+        <p>
+            Based on this review, I planned three enhancements.
+            The software design and engineering enhancement focused
+            on improving application organization and functionality.
+            The algorithms and data structures enhancement incorporated
+            HashMap and TreeMap to improve how contact information was
+            organized and retrieved. The database enhancement integrated
+            SQLite with Java using JDBC to provide persistent storage
+            and CRUD operations.
+        </p>
+
+        <p>
+            The code review helped me understand the importance of
+            evaluating existing software before making changes.
+            It also provided an opportunity to explain development
+            decisions, identify potential problems, and establish
+            a plan for improving the application. These improvements
+            demonstrate my development in software engineering,
+            algorithmic problem-solving, database management,
+            professional communication, and security practices.
+        </p>
+
+        <h3>Code Review Video Presentation</h3>
+
+        <p>
+            The following video presents my review of the original
+            Contact Management Application and discusses the planned
+            enhancements for the CS 499 capstone project.
+        </p>
+
+        <a class="video-link"
+           href="https://snhu-my.sharepoint.com/:v:/g/personal/izabella_long_snhu_edu/IQDlwuFC22fkSqjxxXUTjq0oAUT3I2og63ly-1P_lckMJ2s?e=f1aZNP&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D"
+           target="_blank"
+           rel="noopener noreferrer">
+            Watch Code Review Video
+        </a>
+
+        <p>
+            The original video file is also included in the
+            Code Review project folder.
+        </p>
+
+    </section>
+
+
+    <section id="original-project" class="content-section">
+
+        <h2>Original Project</h2>
+
+        <p>
+            The original Contact Management Application was developed
+            using Java as part of my Computer Science coursework.
+            The purpose of this project was to create an application
+            that manages contact information through programming
+            and object-oriented design. The application provided
+            the foundation for my CS 499 capstone enhancements and
+            allowed me to demonstrate my understanding of Java
+            programming, application functionality, and software
+            development.
+        </p>
+
+        <p>
+            The original application organized contact information
+            using Java classes and provided the foundation for
+            managing contact records. Its original storage approach
+            relied on in-memory data, meaning contact information
+            was temporarily maintained while the application was
+            running rather than stored in a persistent database.
+        </p>
+
+        <p>
+            Reviewing the original application helped me identify
+            areas that could be improved. These included data
+            organization, contact retrieval, application structure,
+            persistent storage, input validation, and software testing.
+            Identifying these areas allowed me to develop a plan
+            for improving the original application through the
+            three required CS 499 enhancement categories.
+        </p>
+
+        <p>
+            The original project is included in this portfolio
+            to demonstrate the starting point of my development
+            work and provide a comparison between the initial
+            application and the enhanced versions. The original
+            Java source files allow reviewers to examine the
+            application's initial structure and understand the
+            changes made throughout the capstone project.
+        </p>
+
+        <p>
+            This artifact demonstrates my foundational experience
+            with Java programming, object-oriented development,
+            and software functionality. It also provides evidence
+            of how I evaluated an existing application and used
+            that evaluation to guide further improvements in
+            software design, algorithms and data structures,
+            and database development.
+        </p>
+
+        <p>
+            The original Java source files and supporting project
+            materials are available in the Original Project folder.
+        </p>
+
+        <a href="originalproject/">
+            View Original Project Files
         </a>
 
     </section>
