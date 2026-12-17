@@ -1,1 +1,35 @@
+Database: 
+File: ContactDatabase.java 
+File: databasecontactdatabasejava.PNG 
+The application utilizes and sets the SQLite contacts table containing contact IDs using SWL Prepared Statement and sets the contact ID to the primary key that allows to insert records to required fields which added SQLite storage compared to in-memory storage. This added additional database functionality to the application. The application changed from the original application by utilizing SQLite storage from in-memory contact storage.
 
+File: ContactDatabase.java 
+File:  databasecontactdatabasejava2.PNG 
+The application had implemented code inquiry which retrieves single or all records utilizing the inputted functions findAllContacts() and findContactById() and converting the database data with the function createContact() to contact objects. The stored contact data can be retrieved from the database and improved structure utilizing objects of the application. The application changed from the original application by implementing features to to retrieve contact data from the database and organized the objects of application more efficiently.
+
+
+File: ContactDatabase.java 
+File:  databasecontactdatabasejava3.PNG 
+The applications changes were implementing SQL update and delete statements verifying and managing with try-with-resources which supports the applications consistently and efficiently utilize update and delete options with error handling for contacts not existing. The application changed from the original application by implementing and imrpoving the update and deletion functions and error handling no exisiting contact data to support all input validations.
+
+
+File: ContactTest.java 
+File: databasecontactdatabasejava4.PNG 
+The application was run through automated unit testing to verify contact data including phone number, invalid IDs, addresses, and no inquiry utilize JUnit implementations and exceptions compared to manual testing and improved the application by utilized automated validated testing. The application changed from the original application by testing through validation testing compared to manual testing. 
+
+
+File: ContactServiceTest.java
+File databasecontactdatabasejava5.PNG 
+The application integrated testing that utilized the database through verifying application data with adding contacts, updating, deleting, and identifying duplicate data with search and sorting functionalities in alphabetical order. The application changed from the original application by the ContactService service layer being tested verifying the logic compared to the backend data operations ContactDatabase of the application that retrieve, update, or delete records storing contacts temporary in-memory.
+
+
+Software Design and Engineering: 
+File: Contact.java 
+File: softwaredesignandengineeringcontactjava.PNG 
+To implement security features within the application, I implemented a constructor to verify contact data that validated the first and last names, address, and inputted the phone number setting it to 10 digits to input while storing the values. These changes improved the security and validation processing in verifying the application's data. The application changed from the original application by adding a constructor and encapsulation with private fields including validation, setting requirements for inputted data, and preventing data corruption and duplications thst fail or bypass length checking.
+
+
+Algorithms and Data Structure: 
+File: ContactService.java 
+File: algorithmsdatastructurescontactservicejava.PNG  
+For the application I inputted the Hashmap and Treemap functionalities for managing and maintaing contact data in order utilizing the contact IDs. Implementing features that detected and prevented duplicate contact ID being inputted, validated, and separated the application operations from database operations that allowed it to synchronizate with in-memory function and database structure. The application changed from the original application by adding restrictions, validation methods, and syncronizes database and in-memory structure.
